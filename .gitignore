@@ -1,0 +1,7 @@
+# Visual Studio / .NET build output and local state
+.vs/
+bin/
+obj/
+packages/
+*.user
+*.suo
